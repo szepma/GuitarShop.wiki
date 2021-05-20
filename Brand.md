@@ -1,5 +1,0 @@
-## addNewBrand
-
-## updateBrandById
-
-## deleteBrandById
